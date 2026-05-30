@@ -1,0 +1,11 @@
+package com.example.crud_mvc.repository;
+
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.stereotype.Repository;
+
+import com.example.crud_mvc.model.Usuario;
+
+@Repository
+public interface UsuarioRepository extends CrudRepository<Usuario, Long>{
+
+}
